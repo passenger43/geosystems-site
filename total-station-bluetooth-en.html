@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>How to connect a total station to Android via Bluetooth | TS Go!</title>
+<meta content="Choose a TS Go! instrument profile, check Bluetooth Classic or BLE connectivity and troubleshoot missing coordinates on Android." name="description"/>
+<meta content="GeoSystems Studio" name="author"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-en.html" rel="canonical"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth.html" hreflang="ru" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-en.html" hreflang="en" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-zh.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-es.html" hreflang="es" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-pt.html" hreflang="pt-BR" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-en.html" hreflang="x-default" rel="alternate"/>
+<meta content="How to connect a total station to Android via Bluetooth | TS Go!" property="og:title"/>
+<meta content="Choose a TS Go! instrument profile, check Bluetooth Classic or BLE connectivity and troubleshoot missing coordinates on Android." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://geosystems-studio.ru/total-station-bluetooth-en.html" property="og:url"/>
+<meta content="GeoSystems Studio" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="ru_RU" property="og:locale:alternate"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="es_ES" property="og:locale:alternate"/>
+<meta content="pt_BR" property="og:locale:alternate"/>
+<meta content="https://geosystems-studio.ru/images/geosystems-logo.png" property="og:image"/>
+<meta content="1254" property="og:image:width"/>
+<meta content="1254" property="og:image:height"/>
+<meta content="GeoSystems Studio" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="How to connect a total station to Android via Bluetooth | TS Go!" name="twitter:title"/>
+<meta content="Choose a TS Go! instrument profile, check Bluetooth Classic or BLE connectivity and troubleshoot missing coordinates on Android." name="twitter:description"/>
+<meta content="https://geosystems-studio.ru/images/geosystems-logo.png" name="twitter:image"/>
+<meta content="#123a5a" name="theme-color"/>
+<link href="./images/geosystems-logo.webp" rel="icon" type="image/webp"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geosystems-studio.ru/#organization",
+      "name": "GeoSystems Studio",
+      "url": "https://geosystems-studio.ru/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://geosystems-studio.ru/images/geosystems-logo.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "email": "geosystemsstudio@yandex.ru",
+      "sameAs": [
+        "https://www.rustore.ru/catalog/developer/7xpzv68y"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://geosystems-studio.ru/#website",
+      "url": "https://geosystems-studio.ru/",
+      "name": "GeoSystems Studio",
+      "publisher": {
+        "@id": "https://geosystems-studio.ru/#organization"
+      },
+      "inLanguage": [
+        "ru",
+        "en",
+        "zh-CN",
+        "es",
+        "pt-BR"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://geosystems-studio.ru/total-station-bluetooth-en.html#webpage",
+      "url": "https://geosystems-studio.ru/total-station-bluetooth-en.html",
+      "name": "How to connect a total station to Android via Bluetooth | TS Go!",
+      "description": "Choose a TS Go! instrument profile, check Bluetooth Classic or BLE connectivity and troubleshoot missing coordinates on Android.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://geosystems-studio.ru/#website"
+      },
+      "about": {
+        "@id": "https://geosystems-studio.ru/tsgo-en.html#software"
+      },
+      "breadcrumb": {
+        "@id": "https://geosystems-studio.ru/total-station-bluetooth-en.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://geosystems-studio.ru/total-station-bluetooth-en.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://geosystems-studio.ru/index-en.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TS Go!",
+          "item": "https://geosystems-studio.ru/tsgo-en.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to connect a total station to Android via Bluetooth",
+          "item": "https://geosystems-studio.ru/total-station-bluetooth-en.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110761250', 'ym');
+
+    ym(110761250, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<link href="./css/style.css" rel="stylesheet"/>
+</head>
+<body class="studio total-station-bluetooth">
+<!-- Yandex.Metrika counter (noscript) -->
+<noscript>
+<div><img alt="" src="https://mc.yandex.ru/watch/110761250" style="position:absolute; left:-9999px;"/>
+</div></noscript>
+<!-- /Yandex.Metrika counter (noscript) -->
+<header class="header">
+<div class="container header-inner"><a class="logo" href="./index-en.html"><img alt="" decoding="async" height="1254" src="./images/geosystems-logo.webp" width="1254"/><span>GeoSystems Studio</span></a>
+<nav class="nav"><a href="./tsgo-en.html">TS Go!</a><a href="./nivelir-en.html">Nivelir</a><a class="" href="./index-en.html#guides">Field guides</a><a class="mobile-download" href="./download-en.html">Download APK</a><a href="#contacts">Contacts</a>
+</nav>
+<div aria-label="Language" class="language-switch"><a href="./total-station-bluetooth.html" hreflang="ru">RU</a><a aria-current="page" href="./total-station-bluetooth-en.html" hreflang="en">EN</a><a href="./total-station-bluetooth-zh.html" hreflang="zh-Hans">中文</a><a href="./total-station-bluetooth-es.html" hreflang="es">ES</a><a href="./total-station-bluetooth-pt.html" hreflang="pt-BR">PT</a>
+</div><a class="button small" href="./download-en.html">Download for Android</a>
+</div>
+</header>
+<main>
+<article class="container manual">
+<div>
+<div class="trail"><a class="" href="./index-en.html">Home</a> / <a class="" href="./tsgo-en.html">TS Go!</a> / Field guides</div>
+<h1>How to connect a total station to Android via Bluetooth</h1>
+<p class="lead">Choose a TS Go! instrument profile, check Bluetooth Classic or BLE connectivity and troubleshoot missing coordinates on Android.</p>
+<section>
+<h2>Choose the connection type</h2>
+<p>For Bluetooth Classic, pair in Android settings first. Select the paired device in TS Go! For a compatible BLE adapter, scan inside the app. BLE support starts with version 1.1.7.</p>
+</section>
+<section>
+<h2>Match the output protocol</h2>
+<p>Check the output format on the instrument against the profile in TS Go! The Bluetooth name identifies the adapter, not the data protocol. If using a serial adapter, match the baud rate and port settings to the instrument.</p>
+</section>
+<div class="grid two">
+<article class="card">
+<h3>Sokkia / Topcon SET</h3>
+<p>Communication profiles for instruments using the SET protocol.</p>
+</article>
+<article class="card">
+<h3>Leica</h3>
+<p>Leica GSI and GeoCOM communication profiles.</p>
+</article>
+<article class="card">
+<h3>Nikon / Spectra Precision</h3>
+<p>Nikon profiles for compatible Nikon, Spectra Precision and Trimble models.</p>
+</article>
+<article class="card">
+<h3>Topcon GTS and compatible instruments</h3>
+<p>Topcon GTS profile and compatible protocols used by selected South, Kolida, CHC, Sanding and Gowin models.</p>
+</article>
+</div><a class="inline" href="./tsgo-en.html#compatibility">Check compatibility →</a>
+<section>
+<h2>Check a known point</h2>
+<p>Set up and orient the station. Measure a control point and send its coordinates. Compare northing, easting and elevation with the control record. If elevation is missing, do not use that shot for vertical checks.</p>
+</section>
+<section>
+<h2>Connected but no measurements?</h2>
+<p>Close any other app using the port. Check the manual for the command to send coordinates. If only angles and distances arrive, check the output mode. Include the instrument model, firmware and adapter type when contacting support.</p>
+</section>
+<div class="actions"><a class="button" href="./tsgo-en.html">TS Go!</a><a class="button secondary" href="./download-en.html#tsgo">Download for Android</a>
+</div>
+<p><a class="inline" href="./dxf-stakeout-en.html">DXF line stakeout and offset checks in TS Go! →</a>
+</p>
+</div>
+<aside><img alt="Total station profile and Bluetooth device selection" height="1920" src="./images/tsgo-02-point-stakeout.webp" width="1080"/>
+<p>Total station profile and Bluetooth device selection</p></aside>
+</article>
+</main>
+<footer class="footer" id="contacts">
+<div class="container footer-inner">
+<div>© GeoSystems Studio</div>
+<div><a href="./index-en.html#docs">Documents</a><a href="https://geosystems-studio.ru/">geosystems-studio.ru</a><a href="mailto:geosystemsstudio@yandex.ru">geosystemsstudio@yandex.ru</a>
+</div>
+</div>
+</footer>
+<script defer="" src="./metrics.js">
+</script>
+</body></html>

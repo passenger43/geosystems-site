@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>DXF line stakeout and offset checks in TS Go!</title>
+<meta content="Check drawing units, select the direction of a baseline and interpret distance along the line and perpendicular offset with a worked example." name="description"/>
+<meta content="GeoSystems Studio" name="author"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-en.html" rel="canonical"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout.html" hreflang="ru" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-en.html" hreflang="en" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-zh.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-es.html" hreflang="es" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-pt.html" hreflang="pt-BR" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-en.html" hreflang="x-default" rel="alternate"/>
+<meta content="DXF line stakeout and offset checks in TS Go!" property="og:title"/>
+<meta content="Check drawing units, select the direction of a baseline and interpret distance along the line and perpendicular offset with a worked example." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://geosystems-studio.ru/dxf-stakeout-en.html" property="og:url"/>
+<meta content="GeoSystems Studio" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="ru_RU" property="og:locale:alternate"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="es_ES" property="og:locale:alternate"/>
+<meta content="pt_BR" property="og:locale:alternate"/>
+<meta content="https://geosystems-studio.ru/images/geosystems-logo.png" property="og:image"/>
+<meta content="1254" property="og:image:width"/>
+<meta content="1254" property="og:image:height"/>
+<meta content="GeoSystems Studio" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="DXF line stakeout and offset checks in TS Go!" name="twitter:title"/>
+<meta content="Check drawing units, select the direction of a baseline and interpret distance along the line and perpendicular offset with a worked example." name="twitter:description"/>
+<meta content="https://geosystems-studio.ru/images/geosystems-logo.png" name="twitter:image"/>
+<meta content="#123a5a" name="theme-color"/>
+<link href="./images/geosystems-logo.webp" rel="icon" type="image/webp"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geosystems-studio.ru/#organization",
+      "name": "GeoSystems Studio",
+      "url": "https://geosystems-studio.ru/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://geosystems-studio.ru/images/geosystems-logo.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "email": "geosystemsstudio@yandex.ru",
+      "sameAs": [
+        "https://www.rustore.ru/catalog/developer/7xpzv68y"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://geosystems-studio.ru/#website",
+      "url": "https://geosystems-studio.ru/",
+      "name": "GeoSystems Studio",
+      "publisher": {
+        "@id": "https://geosystems-studio.ru/#organization"
+      },
+      "inLanguage": [
+        "ru",
+        "en",
+        "zh-CN",
+        "es",
+        "pt-BR"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://geosystems-studio.ru/dxf-stakeout-en.html#webpage",
+      "url": "https://geosystems-studio.ru/dxf-stakeout-en.html",
+      "name": "DXF line stakeout and offset checks in TS Go!",
+      "description": "Check drawing units, select the direction of a baseline and interpret distance along the line and perpendicular offset with a worked example.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://geosystems-studio.ru/#website"
+      },
+      "about": {
+        "@id": "https://geosystems-studio.ru/tsgo-en.html#software"
+      },
+      "breadcrumb": {
+        "@id": "https://geosystems-studio.ru/dxf-stakeout-en.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://geosystems-studio.ru/dxf-stakeout-en.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://geosystems-studio.ru/index-en.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TS Go!",
+          "item": "https://geosystems-studio.ru/tsgo-en.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "DXF line stakeout and offset checks in TS Go!",
+          "item": "https://geosystems-studio.ru/dxf-stakeout-en.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110761250', 'ym');
+
+    ym(110761250, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<link href="./css/style.css" rel="stylesheet"/>
+</head>
+<body class="studio dxf-stakeout">
+<!-- Yandex.Metrika counter (noscript) -->
+<noscript>
+<div><img alt="" src="https://mc.yandex.ru/watch/110761250" style="position:absolute; left:-9999px;"/>
+</div></noscript>
+<!-- /Yandex.Metrika counter (noscript) -->
+<header class="header">
+<div class="container header-inner"><a class="logo" href="./index-en.html"><img alt="" decoding="async" height="1254" src="./images/geosystems-logo.webp" width="1254"/><span>GeoSystems Studio</span></a>
+<nav class="nav"><a href="./tsgo-en.html">TS Go!</a><a href="./nivelir-en.html">Nivelir</a><a class="" href="./index-en.html#guides">Field guides</a><a class="mobile-download" href="./download-en.html">Download APK</a><a href="#contacts">Contacts</a>
+</nav>
+<div aria-label="Language" class="language-switch"><a href="./dxf-stakeout.html" hreflang="ru">RU</a><a aria-current="page" href="./dxf-stakeout-en.html" hreflang="en">EN</a><a href="./dxf-stakeout-zh.html" hreflang="zh-Hans">中文</a><a href="./dxf-stakeout-es.html" hreflang="es">ES</a><a href="./dxf-stakeout-pt.html" hreflang="pt-BR">PT</a>
+</div><a class="button small" href="./download-en.html">Download for Android</a>
+</div>
+</header>
+<main>
+<article class="container manual">
+<div>
+<div class="trail"><a class="" href="./index-en.html">Home</a> / <a class="" href="./tsgo-en.html">TS Go!</a> / Field guides</div>
+<h1>DXF line stakeout and offset checks in TS Go!</h1>
+<p class="lead">Check drawing units, select the direction of a baseline and interpret distance along the line and perpendicular offset with a worked example.</p>
+<section>
+<h2>Check the drawing against control</h2>
+<p>Open the DXF and compare two known points with your control list. Check the drawing units, axis order and distance between the points. A factor of 1,000 often means a mix of metres and millimetres.</p>
+</section>
+<section>
+<h2>Choose the direction A → B</h2>
+<p>Select the design line and check which end is the start. Distance along the line runs from that end to the perpendicular projection of the measured point. Offset is the perpendicular distance to the line.</p>
+</section>
+<section>
+<h2>Example on a 20 m baseline</h2>
+<p>The line runs north. A shot is 12.000 m north and 0.180 m east of A. The projection is 12.000 m from A and the shot is 180 mm right of the line. Reverse the direction to B → A and the distance becomes 8.000 m with the point on the left.</p>
+</section><svg aria-label="A → B · 20 m · 12 m + 8 m · 180 mm" role="img" viewbox="0 0 460 180" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#102c44" height="180" rx="14" width="460"></rect>
+<path d="M40 104H420M40 96v16m228 -16v16m152 -16v16" stroke="#fff" stroke-width="2"></path>
+<path d="M268 104V153" stroke="#ffb043" stroke-dasharray="4 3" stroke-width="2"></path>
+<circle cx="268" cy="153" fill="#ffb043" r="5"></circle>
+<path d="M268 115h11v-11M40 32h45l-8 -5m8 5-8 5" fill="none" stroke="#94d5dc"></path>
+<g fill="white" font-size="15"><text x="94" y="37">N</text><text x="22" y="109">A</text><text x="430" y="109">B</text><text x="130" y="136">12 m</text><text x="328" y="136">8 m</text><text fill="#ffb043" x="281" y="166">180 mm</text></g>
+</svg>
+<div class="sample"><a class="inline" download="" href="./downloads/axis-20m.dxf">Sample DXF · 20 m ↓</a>
+<p>DXF (X = E, Y = N) · m</p><code>A (100, 100)<br/>B (100, 120)<br/>P (100.180, 112)</code>
+</div>
+<section>
+<h2>Take a second shot</h2>
+<p>To set out on the line in this example, move the prism 180 mm west. Measure again and compare the residual offset with the project tolerance. Check from an independent reference before marking the point.</p>
+</section>
+<div class="actions"><a class="button" href="./tsgo-en.html">TS Go!</a><a class="button secondary" href="./download-en.html#tsgo">Download for Android</a>
+</div>
+<p><a class="inline" href="./total-station-bluetooth-en.html">How to connect a total station to Android via Bluetooth →</a>
+</p>
+</div>
+<aside><img alt="Building axis selected on a DXF floor plan" height="1920" src="./images/tsgo-01-connection.webp" width="1080"/>
+<p>Building axis selected on a DXF floor plan</p></aside>
+</article>
+</main>
+<footer class="footer" id="contacts">
+<div class="container footer-inner">
+<div>© GeoSystems Studio</div>
+<div><a href="./index-en.html#docs">Documents</a><a href="https://geosystems-studio.ru/">geosystems-studio.ru</a><a href="mailto:geosystemsstudio@yandex.ru">geosystemsstudio@yandex.ru</a>
+</div>
+</div>
+</footer>
+<script defer="" src="./metrics.js">
+</script>
+</body></html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>在 TS Go! 中进行 DXF 轴线放样与偏距检查</title>
+<meta content="通过现场算例核对图纸单位、设置轴线方向并理解沿线距离与垂直偏距。" name="description"/>
+<meta content="GeoSystems Studio" name="author"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-zh.html" rel="canonical"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout.html" hreflang="ru" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-en.html" hreflang="en" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-zh.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-es.html" hreflang="es" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-pt.html" hreflang="pt-BR" rel="alternate"/>
+<link href="https://geosystems-studio.ru/dxf-stakeout-en.html" hreflang="x-default" rel="alternate"/>
+<meta content="在 TS Go! 中进行 DXF 轴线放样与偏距检查" property="og:title"/>
+<meta content="通过现场算例核对图纸单位、设置轴线方向并理解沿线距离与垂直偏距。" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://geosystems-studio.ru/dxf-stakeout-zh.html" property="og:url"/>
+<meta content="GeoSystems Studio" property="og:site_name"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="ru_RU" property="og:locale:alternate"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="es_ES" property="og:locale:alternate"/>
+<meta content="pt_BR" property="og:locale:alternate"/>
+<meta content="https://geosystems-studio.ru/images/geosystems-logo.png" property="og:image"/>
+<meta content="1254" property="og:image:width"/>
+<meta content="1254" property="og:image:height"/>
+<meta content="GeoSystems Studio" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="在 TS Go! 中进行 DXF 轴线放样与偏距检查" name="twitter:title"/>
+<meta content="通过现场算例核对图纸单位、设置轴线方向并理解沿线距离与垂直偏距。" name="twitter:description"/>
+<meta content="https://geosystems-studio.ru/images/geosystems-logo.png" name="twitter:image"/>
+<meta content="#123a5a" name="theme-color"/>
+<link href="./images/geosystems-logo.webp" rel="icon" type="image/webp"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geosystems-studio.ru/#organization",
+      "name": "GeoSystems Studio",
+      "url": "https://geosystems-studio.ru/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://geosystems-studio.ru/images/geosystems-logo.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "email": "geosystemsstudio@yandex.ru",
+      "sameAs": [
+        "https://www.rustore.ru/catalog/developer/7xpzv68y"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://geosystems-studio.ru/#website",
+      "url": "https://geosystems-studio.ru/",
+      "name": "GeoSystems Studio",
+      "publisher": {
+        "@id": "https://geosystems-studio.ru/#organization"
+      },
+      "inLanguage": [
+        "ru",
+        "en",
+        "zh-CN",
+        "es",
+        "pt-BR"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://geosystems-studio.ru/dxf-stakeout-zh.html#webpage",
+      "url": "https://geosystems-studio.ru/dxf-stakeout-zh.html",
+      "name": "在 TS Go! 中进行 DXF 轴线放样与偏距检查",
+      "description": "通过现场算例核对图纸单位、设置轴线方向并理解沿线距离与垂直偏距。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://geosystems-studio.ru/#website"
+      },
+      "about": {
+        "@id": "https://geosystems-studio.ru/tsgo-zh.html#software"
+      },
+      "breadcrumb": {
+        "@id": "https://geosystems-studio.ru/dxf-stakeout-zh.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://geosystems-studio.ru/dxf-stakeout-zh.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://geosystems-studio.ru/index-zh.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TS Go!",
+          "item": "https://geosystems-studio.ru/tsgo-zh.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "在 TS Go! 中进行 DXF 轴线放样与偏距检查",
+          "item": "https://geosystems-studio.ru/dxf-stakeout-zh.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110761250', 'ym');
+
+    ym(110761250, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<link href="./css/style.css" rel="stylesheet"/>
+</head>
+<body class="studio dxf-stakeout">
+<!-- Yandex.Metrika counter (noscript) -->
+<noscript>
+<div><img alt="" src="https://mc.yandex.ru/watch/110761250" style="position:absolute; left:-9999px;"/>
+</div></noscript>
+<!-- /Yandex.Metrika counter (noscript) -->
+<header class="header">
+<div class="container header-inner"><a class="logo" href="./index-zh.html"><img alt="" decoding="async" height="1254" src="./images/geosystems-logo.webp" width="1254"/><span>GeoSystems Studio</span></a>
+<nav class="nav"><a href="./tsgo-zh.html">TS Go!</a><a href="./nivelir-zh.html">Nivelir</a><a class="" href="./index-zh.html#guides">现场指南</a><a class="mobile-download" href="./download-zh.html">下载 APK</a><a href="#contacts">联系</a>
+</nav>
+<div aria-label="Language" class="language-switch"><a href="./dxf-stakeout.html" hreflang="ru">RU</a><a href="./dxf-stakeout-en.html" hreflang="en">EN</a><a aria-current="page" href="./dxf-stakeout-zh.html" hreflang="zh-Hans">中文</a><a href="./dxf-stakeout-es.html" hreflang="es">ES</a><a href="./dxf-stakeout-pt.html" hreflang="pt-BR">PT</a>
+</div><a class="button small" href="./download-zh.html">下载安卓应用</a>
+</div>
+</header>
+<main>
+<article class="container manual">
+<div>
+<div class="trail"><a class="" href="./index-zh.html">首页</a> / <a class="" href="./tsgo-zh.html">TS Go!</a> / 现场指南</div>
+<h1>在 TS Go! 中进行 DXF 轴线放样与偏距检查</h1>
+<p class="lead">通过现场算例核对图纸单位、设置轴线方向并理解沿线距离与垂直偏距。</p>
+<section>
+<h2>核对图纸</h2>
+<p>打开 DXF，将两个已知点与控制点坐标表进行比较。核对图纸单位、坐标轴顺序和点间距。相差 1000 倍通常意味着混用了米和毫米。</p>
+</section>
+<section>
+<h2>确定方向 A → B</h2>
+<p>选择设计线并确认起点。沿线距离是从起点到实测点在线上垂足的距离。偏距是实测点到轴线的垂直距离。</p>
+</section>
+<section>
+<h2>20 m 轴线算例</h2>
+<p>轴线向北。实测点在 A 点以北 12.000 m、以东 0.180 m 处。垂足距 A 点 12.000 m，实测点在轴线右侧 180 mm。改为 B → A 后，沿线距离为 8.000 m，点位于左侧。</p>
+</section><svg aria-label="A → B · 20 m · 12 m + 8 m · 180 mm" role="img" viewbox="0 0 460 180" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#102c44" height="180" rx="14" width="460"></rect>
+<path d="M40 104H420M40 96v16m228 -16v16m152 -16v16" stroke="#fff" stroke-width="2"></path>
+<path d="M268 104V153" stroke="#ffb043" stroke-dasharray="4 3" stroke-width="2"></path>
+<circle cx="268" cy="153" fill="#ffb043" r="5"></circle>
+<path d="M268 115h11v-11M40 32h45l-8 -5m8 5-8 5" fill="none" stroke="#94d5dc"></path>
+<g fill="white" font-size="15"><text x="94" y="37">N</text><text x="22" y="109">A</text><text x="430" y="109">B</text><text x="130" y="136">12 m</text><text x="328" y="136">8 m</text><text fill="#ffb043" x="281" y="166">180 mm</text></g>
+</svg>
+<div class="sample"><a class="inline" download="" href="./downloads/axis-20m.dxf">下载 DXF 示例 · 20 m ↓</a>
+<p>DXF (X = E, Y = N) · m</p><code>A (100, 100)<br/>B (100, 120)<br/>P (100.180, 112)</code>
+</div>
+<section>
+<h2>再次测量</h2>
+<p>本例中将棱镜向西移动 180 mm 即可到达轴线。重新测量，将剩余偏距与项目容差比较。标记前用独立参考点复核。</p>
+</section>
+<div class="actions"><a class="button" href="./tsgo-zh.html">TS Go!</a><a class="button secondary" href="./download-zh.html#tsgo">下载安卓应用</a>
+</div>
+<p><a class="inline" href="./total-station-bluetooth-zh.html">如何通过蓝牙将全站仪连接到安卓手机 →</a>
+</p>
+</div>
+<aside><img alt="在 DXF 平面图中选择建筑轴线" height="1920" src="./images/tsgo-01-connection.webp" width="1080"/>
+<p>在 DXF 平面图中选择建筑轴线</p></aside>
+</article>
+</main>
+<footer class="footer" id="contacts">
+<div class="container footer-inner">
+<div>© GeoSystems Studio</div>
+<div><a href="./index-zh.html#docs">文件</a><a href="https://geosystems-studio.ru/">geosystems-studio.ru</a><a href="mailto:geosystemsstudio@yandex.ru">geosystemsstudio@yandex.ru</a>
+</div>
+</div>
+</footer>
+<script defer="" src="./metrics.js">
+</script>
+</body></html>

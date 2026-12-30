@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Как подключить тахеометр к Android по Bluetooth | TS Go!</title>
+<meta content="Как выбрать профиль прибора в TS Go!, проверить связь через Bluetooth Classic или BLE и разобраться, почему координаты не приходят на телефон." name="description"/>
+<meta content="GeoSystems Studio" name="author"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth.html" rel="canonical"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth.html" hreflang="ru" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-en.html" hreflang="en" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-zh.html" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-es.html" hreflang="es" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-pt.html" hreflang="pt-BR" rel="alternate"/>
+<link href="https://geosystems-studio.ru/total-station-bluetooth-en.html" hreflang="x-default" rel="alternate"/>
+<meta content="Как подключить тахеометр к Android по Bluetooth | TS Go!" property="og:title"/>
+<meta content="Как выбрать профиль прибора в TS Go!, проверить связь через Bluetooth Classic или BLE и разобраться, почему координаты не приходят на телефон." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://geosystems-studio.ru/total-station-bluetooth.html" property="og:url"/>
+<meta content="GeoSystems Studio" property="og:site_name"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="es_ES" property="og:locale:alternate"/>
+<meta content="pt_BR" property="og:locale:alternate"/>
+<meta content="https://geosystems-studio.ru/images/geosystems-logo.png" property="og:image"/>
+<meta content="1254" property="og:image:width"/>
+<meta content="1254" property="og:image:height"/>
+<meta content="GeoSystems Studio" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Как подключить тахеометр к Android по Bluetooth | TS Go!" name="twitter:title"/>
+<meta content="Как выбрать профиль прибора в TS Go!, проверить связь через Bluetooth Classic или BLE и разобраться, почему координаты не приходят на телефон." name="twitter:description"/>
+<meta content="https://geosystems-studio.ru/images/geosystems-logo.png" name="twitter:image"/>
+<meta content="#123a5a" name="theme-color"/>
+<link href="./images/geosystems-logo.webp" rel="icon" type="image/webp"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geosystems-studio.ru/#organization",
+      "name": "GeoSystems Studio",
+      "url": "https://geosystems-studio.ru/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://geosystems-studio.ru/images/geosystems-logo.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "email": "geosystemsstudio@yandex.ru",
+      "sameAs": [
+        "https://www.rustore.ru/catalog/developer/7xpzv68y"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://geosystems-studio.ru/#website",
+      "url": "https://geosystems-studio.ru/",
+      "name": "GeoSystems Studio",
+      "publisher": {
+        "@id": "https://geosystems-studio.ru/#organization"
+      },
+      "inLanguage": [
+        "ru",
+        "en",
+        "zh-CN",
+        "es",
+        "pt-BR"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://geosystems-studio.ru/total-station-bluetooth.html#webpage",
+      "url": "https://geosystems-studio.ru/total-station-bluetooth.html",
+      "name": "Как подключить тахеометр к Android по Bluetooth | TS Go!",
+      "description": "Как выбрать профиль прибора в TS Go!, проверить связь через Bluetooth Classic или BLE и разобраться, почему координаты не приходят на телефон.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://geosystems-studio.ru/#website"
+      },
+      "about": {
+        "@id": "https://geosystems-studio.ru/tsgo.html#software"
+      },
+      "breadcrumb": {
+        "@id": "https://geosystems-studio.ru/total-station-bluetooth.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://geosystems-studio.ru/total-station-bluetooth.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://geosystems-studio.ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TS Go!",
+          "item": "https://geosystems-studio.ru/tsgo.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Как подключить тахеометр к Android по Bluetooth",
+          "item": "https://geosystems-studio.ru/total-station-bluetooth.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110761250', 'ym');
+
+    ym(110761250, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<link href="./css/style.css" rel="stylesheet"/>
+</head>
+<body class="studio total-station-bluetooth">
+<!-- Yandex.Metrika counter (noscript) -->
+<noscript>
+<div><img alt="" src="https://mc.yandex.ru/watch/110761250" style="position:absolute; left:-9999px;"/>
+</div></noscript>
+<!-- /Yandex.Metrika counter (noscript) -->
+<header class="header">
+<div class="container header-inner"><a class="logo" href="./"><img alt="" decoding="async" height="1254" src="./images/geosystems-logo.webp" width="1254"/><span>GeoSystems Studio</span></a>
+<nav class="nav"><a href="./tsgo.html">TS Go!</a><a href="./nivelir.html">Нивелир</a><a class="" href="./#guides">Инструкции</a><a class="mobile-download" href="./download.html">Скачать APK</a><a href="#contacts">Контакты</a>
+</nav>
+<div aria-label="Language" class="language-switch"><a aria-current="page" href="./total-station-bluetooth.html" hreflang="ru">RU</a><a href="./total-station-bluetooth-en.html" hreflang="en">EN</a><a href="./total-station-bluetooth-zh.html" hreflang="zh-Hans">中文</a><a href="./total-station-bluetooth-es.html" hreflang="es">ES</a><a href="./total-station-bluetooth-pt.html" hreflang="pt-BR">PT</a>
+</div><a class="button small" href="./download.html">Скачать для Android</a>
+</div>
+</header>
+<main>
+<article class="container manual">
+<div>
+<div class="trail"><a class="" href="./">Главная</a> / <a class="" href="./tsgo.html">TS Go!</a> / Инструкции</div>
+<h1>Как подключить тахеометр к Android по Bluetooth</h1>
+<p class="lead">Как выбрать профиль прибора в TS Go!, проверить связь через Bluetooth Classic или BLE и разобраться, почему координаты не приходят на телефон.</p>
+<section>
+<h2>Определите тип связи</h2>
+<p>Для Bluetooth Classic сначала выполните сопряжение в настройках Android. В TS Go! выберите прибор из списка сопряжённых устройств. Для совместимого BLE-адаптера запустите поиск в самом приложении. Поддержка BLE появилась в версии 1.1.7.</p>
+</section>
+<section>
+<h2>Выберите профиль тахеометра</h2>
+<p>Сверьте формат вывода в меню прибора с профилем в TS Go!. Название адаптера в списке Bluetooth не определяет протокол тахеометра. Для последовательного адаптера скорость и параметры порта должны совпадать с настройками прибора.</p>
+</section>
+<div class="grid two">
+<article class="card">
+<h3>Sokkia / Topcon SET</h3>
+<p>Профили обмена для приборов, работающих по протоколу SET.</p>
+</article>
+<article class="card">
+<h3>Leica</h3>
+<p>Профили обмена Leica GSI и GeoCOM.</p>
+</article>
+<article class="card">
+<h3>Nikon / Spectra Precision</h3>
+<p>Профили Nikon для совместимых моделей Nikon, Spectra Precision и Trimble.</p>
+</article>
+<article class="card">
+<h3>Topcon GTS и совместимые</h3>
+<p>Профиль Topcon GTS и совместимые протоколы отдельных моделей South, Kolida, CHC, Sanding и Gowin.</p>
+</article>
+</div><a class="inline" href="./tsgo.html#compatibility">Проверить совместимость →</a>
+<section>
+<h2>Проверьте координаты на известной точке</h2>
+<p>Установите и ориентируйте прибор. Выполните измерение контрольной точки и передайте координаты. Сравните северную и восточную координаты и высоту с известными значениями. Если высота не передаётся, не используйте её для контроля отметок.</p>
+</section>
+<section>
+<h2>Прибор виден, но измерений нет</h2>
+<p>Проверьте, что порт не занят другим приложением, и уточните в инструкции прибора, как отправлять координаты. Если в ответ приходят только углы и расстояния, проверьте режим вывода. Для обращения в поддержку укажите модель, прошивку и тип адаптера.</p>
+</section>
+<div class="actions"><a class="button" href="./tsgo.html">TS Go!</a><a class="button secondary" href="./download.html#tsgo">Скачать для Android</a>
+</div>
+<p><a class="inline" href="./dxf-stakeout.html">Разбивка оси по DXF и проверка отступа в TS Go! →</a>
+</p>
+</div>
+<aside><img alt="Выбор тахеометра и устройства Bluetooth" height="1920" src="./images/tsgo-02-point-stakeout.webp" width="1080"/>
+<p>Выбор тахеометра и устройства Bluetooth</p></aside>
+</article>
+</main>
+<footer class="footer" id="contacts">
+<div class="container footer-inner">
+<div>© GeoSystems Studio</div>
+<div><a href="./#docs">Документы</a><a href="https://geosystems-studio.ru/">geosystems-studio.ru</a><a href="mailto:geosystemsstudio@yandex.ru">geosystemsstudio@yandex.ru</a>
+</div>
+</div>
+</footer>
+<script defer="" src="./metrics.js">
+</script>
+</body></html>

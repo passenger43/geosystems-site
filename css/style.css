@@ -621,3 +621,112 @@ h4 {
     height: 70px;
   }
 }
+
+
+/* Product pages and field guides */
+.studio {--text:#102c44; --muted:#415c70; --blue:#075d75; --bg:#f1f6f7; overflow-wrap:anywhere}
+.studio .header {position:relative}
+.studio .header-inner {min-height:76px}
+.studio .button {border-radius:8px; line-height:1.35; padding:11px 18px; text-align:center}
+.studio .button.small {padding:8px 13px;font-size:14px}
+.studio .language-switch a {border:0; border-radius:5px; padding:8px 6px}
+.studio .language-switch a[aria-current] {background:#d9eef0}
+.studio .hero {
+  color:white;
+  background-color:#09243b;
+  background-image:linear-gradient(95deg,#09243b 14%,#09243bc9 44%,transparent 94%),
+  radial-gradient(ellipse at 74% 58%,#15728580,transparent 58%),
+  linear-gradient(#99e6fa12 1px,transparent 1px),linear-gradient(90deg,#99e6fa12 1px,transparent 1px);
+  background-size:auto,auto,38px 38px,38px 38px;
+  padding:52px 0;
+  overflow:hidden;
+}
+.studio .hero-inner {grid-template-columns:1.28fr 1fr; min-height:424px}
+.studio .hero h1 {font-size:clamp(38px,4.55vw,64px);line-height:1.06;letter-spacing:-.036em;text-wrap:balance}
+.studio .hero .lead {color:#dae9f4; font-size:19px; max-width:65ch}
+.studio .hero .eyebrow {color:#83e1df;letter-spacing:.13em;margin-bottom:20px;display:flex;align-items:center;gap:12px}
+.studio .hero .eyebrow:before {content:"";height:2px;width:28px;background:#ffb43d}
+.studio .hero .button {background:#ffb43d;color:#10273c; padding:13px 20px}
+.studio .hero .secondary {color:white;background:#123249;border-color:#7896ac}
+.more {display:flex; flex-wrap:wrap; gap:12px 20px;margin-top:22px;font-size:15px}
+.more a,.inline,.trail a {color:var(--blue);text-decoration:underline;text-underline-offset:4px;font-weight:600;line-height:1.6}
+.hero .more a {color:#a1e2ee}
+.instrument {display:grid;place-items:center;position:relative;isolation:isolate}
+.instrument:before,.instrument:after {content:"";position:absolute;z-index:-1}
+.instrument:before {width:380px;height:380px;border:1px dashed #8deae47a;border-radius:50%;box-shadow:0 0 0 38px #80f4f409,0 0 0 39px #a0efea24}
+.instrument:after {width:440px;height:114px;transform:rotate(-19deg);border:1px solid #82eee875;background:repeating-linear-gradient(90deg,#71d4d75e 0 1px,transparent 1px 55px);outline:1px solid #93ffffff;outline-offset:7px;opacity:.65}
+.glass {width:214px;aspect-ratio: .48;border:6px solid #061323;outline:1px solid #7f9dac;border-radius:26px;overflow:hidden;position:relative;box-shadow:0 18px 34px #030e1f70;background:#10273c}
+.glass img {width:140%;max-width:none;position:absolute;top:-11%;left:-20%}
+.studio .card,.studio .download-card {box-shadow:none;border-radius:14px}
+.studio .section {padding:48px 0}
+.studio .section h2 {text-wrap:balance}
+.readings {margin-top:22px}
+.readings a {display:grid;align-content:start;gap:10px;line-height:1.55}
+.readings a:hover {border-color:#008296}
+.readings strong {font-size:20px;color:var(--blue)}
+.readings span,.manual aside {color:var(--muted)}
+.studio .screenshot {border-radius:14px;box-shadow:none}
+.screenshot p {padding:0 15px;line-height:1.4;font-size:15px}
+.manual {padding-block:52px;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:7%;align-items:start}
+.manual h1 {font-size:clamp(32px,4vw,48px);text-wrap:balance}
+.manual h2 {font-size:26px;margin-top:32px}
+.manual p {font-size:18px}
+.manual aside {position:sticky;top:24px;text-align:center}
+.manual aside img {border-radius:16px}
+.manual aside p,.manual .card p {font-size:16px}
+.manual .grid {margin-bottom:20px}
+.manual svg {width:100%;max-width:560px}
+.trail {margin-bottom:24px}
+.studio a:focus-visible {outline:3px solid #008bd1;outline-offset:3px}
+.studio .hero a:focus-visible {outline-color:white}
+.studio .footer-inner {line-height:1.6}
+@media(max-width:1140px) {
+  .studio .header-inner {flex-wrap:wrap;gap:10px;padding-block:12px}
+  .studio .nav {order:4;width:100%;flex-wrap:wrap;padding:6px 0}
+  .studio .language-switch {width:auto;order:0;padding:0}
+  .studio .product-card {grid-template-columns:1fr}
+  .studio .hero-inner {gap:24px}
+}
+@media(max-width:760px) {
+  .studio .hero-inner,.manual {grid-template-columns:minmax(0,1fr)}
+  .studio .header-inner>.button {display:none}
+  .studio .nav {gap:8px 15px;font-size:14px}
+  .studio .hero {padding:34px 0 0}
+  .studio .hero:not(:has(.hero-inner)) {padding-bottom:28px}
+  .studio .hero h1 {font-size:clamp(32px,8.5vw,46px)}
+  .studio .hero .lead {font-size:17px}
+  .studio .hero-actions {gap:8px;margin-top:20px}
+  .studio .hero .button {padding:11px 14px}
+  .studio .instrument {height:296px;align-items:start;margin-top:6px}
+  .studio .instrument:before {width:304px;height:304px;top:15px}
+  .studio .instrument:after {top:115px}
+  .studio .section,.manual {padding-block:32px}
+  .manual {gap:28px}
+  .manual aside {max-width:240px;position:static;margin:auto}
+  .studio .download-card {grid-template-columns:minmax(0,1fr);padding:18px}
+  .studio .grid,.studio .download-grid {grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:520px) {
+  .studio .logo {font-size:17px;gap:6px}
+  .studio .logo img {width:30px;height:30px}
+  .studio .language-switch {gap:2px}
+  .studio .language-switch a {font-size:12px;padding:8px 5px}
+  .studio .nav {justify-content:space-between;gap:8px 11px}
+}
+@media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
+.studio .mobile-download {display:none;color:var(--blue);font-weight:bold}
+.studio .sample {margin-top:16px;border-left:3px solid #07827e;padding:12px 20px;background:white}
+.studio .sample p {font-size:15px;margin:6px 0}
+.studio .sample code {font-size:16px;line-height:1.55}
+.studio .footer-inner>div {display:flex;flex-wrap:wrap;gap:12px}
+.studio .glass img {top:-13.5%;width:142%;left:-21%}
+.nivelir .glass img {top:-9.6%;width:126%;left:-13%}
+.nivelir .glass {aspect-ratio:.536}
+.studio .hero-actions {gap:10px}
+@media(max-width:760px) {
+  .studio .mobile-download {display:block}
+  .studio .nav a[href="#contacts"] {display:none}
+  .studio .hero .button {font-size:15px;padding-inline:12px}
+  .studio .hero .more {font-size:14px;gap:8px 14px}
+  .studio.download .hero {padding-bottom:30px}
+}
